@@ -1,6 +1,6 @@
 # BWM-XMD
 
-A WhatsApp Bot built with Baileys
+A WhatsApp Bot built with Baileys (Full Hidden Bot code, what runs!)
 
 ## Author
 Ibrahimadams
