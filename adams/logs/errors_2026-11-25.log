@@ -1,0 +1,3 @@
+[2026-11-25T10:13:33.930Z] [ERROR] Post-connection setup error:
+Error: Timed Out
+    at /home/user/.dump/bwm-xmd-go-v2/stage3/node_modules/@whiskeysockets/baileys/lib/Utils/generics.js:152:32
